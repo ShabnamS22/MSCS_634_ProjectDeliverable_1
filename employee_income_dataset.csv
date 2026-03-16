@@ -1,0 +1,11 @@
+age,gender,education_years,employment_type,hours_per_week,annual_income,marital_status,job_satisfaction,years_experience,income_class
+25,Male,16,Private,40,45000,Single,3,3,<=50K
+32,Female,18,Government,38,62000,Married,4,10,>50K
+45,Male,14,Private,50,72000,Married,5,20,>50K
+29,Female,16,Self-employed,35,52000,Single,4,7,>50K
+41,Male,12,Private,45,48000,Married,3,18,<=50K
+36,Female,15,Government,40,68000,Divorced,4,12,>50K
+52,Male,10,Private,55,53000,Married,3,30,>50K
+23,Female,14,Private,30,32000,Single,2,2,<=50K
+48,Male,13,Self-employed,42,61000,Married,4,22,>50K
+39,Female,16,Government,40,70000,Married,5,15,>50K
